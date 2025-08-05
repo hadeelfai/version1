@@ -1,0 +1,20 @@
+# Frontend
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.env.development
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Backend  
+backend/.env
+backend/.env.local
+backend/.env.production
+backend/.env.development
+backend/node_modules/
+backend/dist/
+
+# General
+*.log
+.DS_Store
